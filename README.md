@@ -6,7 +6,7 @@ relic rewards on screen and tracks your arbitration runs straight from EE.log.
 This fork adds a full Turkish interface and Turkish game-language support for
 relic rewards, riven scanning and item names.
 
-**[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
+**[Windows installer indir](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** | **[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
 
 ## Türkçe
 
@@ -25,8 +25,10 @@ Türkçe çatalın ekledikleri:
 - Türkçe evcil hayvan renk ve desen adları
 - Windows Türkçe OCR dil paketi desteği; paket yoksa İngilizceye güvenli geri dönüş
 
-Kurulum için [Releases](https://github.com/bahattinercan/wfhelper-tr/releases)
-sayfasındaki `WFHelper-<sürüm>-Setup.exe` dosyasını çalıştırın. Arayüz dili
+Kurulum için [WFHelper-2.3.0-tr.3-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)
+dosyasını indirip çalıştırın; tüm sürümler
+[Releases](https://github.com/bahattinercan/wfhelper-tr/releases) sayfasında.
+Arayüz dili
 varsayılan olarak işletim sisteminden algılanır; isterseniz Ayarlar'dan
 değiştirebilirsiniz.
 
@@ -81,7 +83,7 @@ your own timers can show desktop notifications while you play.
 
 ## Install
 
-Download the latest `WFHelper-<version>-Setup.exe` from [Releases](https://github.com/bahattinercan/wfhelper-tr/releases) and run it.
+Download **[WFHelper-2.3.0-tr.3-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** (Windows installer) and run it. All releases are on [Releases](https://github.com/bahattinercan/wfhelper-tr/releases).
 
 Windows SmartScreen may warn you the first time because the installer is
 not code-signed: click "More info", then "Run anyway".
