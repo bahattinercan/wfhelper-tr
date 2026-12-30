@@ -6,7 +6,7 @@ relic rewards on screen and tracks your arbitration runs straight from EE.log.
 This fork adds a full Turkish interface and Turkish game-language support for
 relic rewards, riven scanning and item names.
 
-**[Windows installer indir](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** | **[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
+**[Windows installer indir](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** | **[Tanıtım sitesi](https://bahattinercan.github.io/wfhelper-tr/)** | **[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
 
 ## Türkçe
 
@@ -26,7 +26,8 @@ Türkçe çatalın ekledikleri:
 - Windows Türkçe OCR dil paketi desteği; paket yoksa İngilizceye güvenli geri dönüş
 
 Kurulum için [WFHelper-2.3.0-tr.3-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)
-dosyasını indirip çalıştırın; tüm sürümler
+dosyasını indirip çalıştırın; tanıtım ve ekran görüntüleri için
+[tanıtım sitesine](https://bahattinercan.github.io/wfhelper-tr/) göz atın. Tüm sürümler
 [Releases](https://github.com/bahattinercan/wfhelper-tr/releases) sayfasında.
 Arayüz dili
 varsayılan olarak işletim sisteminden algılanır; isterseniz Ayarlar'dan
