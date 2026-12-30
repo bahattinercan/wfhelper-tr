@@ -1,3 +1,4 @@
+import { translateTurkishRivenText } from "../../config/shared/turkishRivenText";
 import { getGameLocale } from "../../services/gameLocale";
 import { levenshteinDistance } from "../../services/rewardScannerUtils";
 import {
@@ -164,11 +165,17 @@ function isSpanishClient(): boolean {
   return getGameLocale() === "es";
 }
 
+function isTurkishClient(): boolean {
+  return getGameLocale() === "tr";
+}
+
 function preprocessOcrText(raw: string): string {
-  let text = (isSpanishClient() ? translateSpanishRivenText(raw) : raw).replace(
-    TRAIT_LOCK_TAIL,
-    "$1",
-  );
+  const source = isSpanishClient()
+    ? translateSpanishRivenText(raw)
+    : isTurkishClient()
+      ? translateTurkishRivenText(raw)
+      : raw;
+  let text = source.replace(TRAIT_LOCK_TAIL, "$1");
   // The padlock leading a locked stat can read as a digit ("8 +99,5%"); glued to a
   // multiplier, "8x1,51" collapsed to "81.51" and the stat lost its value.
   text = text.replace(/^\d(?=x\s*\d)/gim, "");
