@@ -1,6 +1,7 @@
-# AGENTS.md - WFHelper fork (bahattinercan)
+# AGENTS.md - WFHelper-TR fork (bahattinercan/wfhelper-tr)
 
-Public fork of `SunlessDantes/WFHelper` (MIT), which continues `WFHelper/WFHelper`.
+Public Turkish fork of `SunlessDantes/WFHelper` (MIT), which continues
+`WFHelper/WFHelper`. The GitHub repository is `bahattinercan/wfhelper-tr`.
 The active work is on branch `feat/turkish-support-v2`, based on Sunless `main`
 at `0684613` (29 Dec 2026); the earlier `feat/turkish-support` branch on the
 upstream base is archived. Read `docs/turkish-support.md` first for the Turkish

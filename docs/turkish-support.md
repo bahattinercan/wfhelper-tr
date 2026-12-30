@@ -1,6 +1,6 @@
 # Türkçe destek çalışma notları
 
-Çatal: `bahattinercan/WFHelper` (SunlessDantes/WFHelper, MIT lisanslı WFHelper/WFHelper devam çatalı).
+Çatal: `bahattinercan/wfhelper-tr` (SunlessDantes/WFHelper, MIT lisanslı WFHelper/WFHelper devam çatalı; GitHub deposu 30 Aralık 2026'da wfhelper-tr olarak yeniden adlandırıldı).
 Aktif dal: `feat/turkish-support-v2`, taban `upstream/main` (`0684613`, 29 Ara 2026).
 Eski dal `feat/turkish-support` (upstream `06fa6897` tabanlı 8 commit) arşivde duruyor;
 yeni mimaride çoğu karşılığı Sunless tarafından farklı şekilde çözüldüğü için taşınmadı.
@@ -32,20 +32,20 @@ riven metni ve arayüz dilinin Türkçesiydi.
 
 ## Bu dalda eklenen Türkçe parçalar
 
-| Dosya | Ne yapar |
-| --- | --- |
-| `services/ocrLanguage.ts` | Oyun dilini Windows OCR etiketine çevirir; reward taraması için `ko` ve `tr` paketlerini seçer |
-| `services/korean/koLocale.ts`, `services/korean/koOcr.ts` | OCR dil seçimi ve dil paketi probe'u aktif dile göre genelleştirildi; dil başına bir kez probe, eksik paket uyarısı |
-| `config/shared/textNormalize.ts` | `foldDiacritics`: `İ/ı` ve tüm aksanlar katlanır; `normalizeForSearch` ve `normalizeForOcr` kullanır |
-| `config/shared/turkishRivenText.ts` | Türkçe riven OCR metnini İngilizce stat sözlüğüne çevirir (baştaki `%`, yapışık `sn`, `Grineer'a ... verir`, OCR harf kaymaları) |
-| `ipc/overlay/rivenScanText.ts` | `preprocessOcrText` içinde `tr` için Türkçe çeviriyi çağırır |
-| `services/rivenNames.ts` | `cleanTurkishStatLabel`: `%`, `sn`, `verir` temizliği; `SlideAttackCritChanceMod` override'ı |
-| `services/rewardOcrOnnx.ts` | ONNX satır temizliği tüm yazı sistemlerini korur (`ş, ğ, ı, İ, ç, ö, ü`) |
-| `src/i18n/tr.json` | Türkçe arayüz kataloğu: 3.146 çeviri; 97 anahtar İngilizce fallback (özel ad, kısaltma, WTB/WTS, relic tier, placeholder biçimleri) |
-| `src/lib/i18n.ts`, `ipc/overlayI18n.ts` | `tr` dili seçeneklerde, yükleyicide ve overlay sözlüklerinde |
-| `src/data/petTraits.json`, `src/data/petTraits.ts` | 166 renk/desen adına DE `dict.tr.json` karşılığı eklendi; `tr` alanı zorunlu |
-| `src/components/settings/AboutCard.svelte` | `warframe-api-helper` bağlantısı `hex-call` deposuna çevrildi |
-| `tests/main/turkish/*` | Dil normalizasyonu, reward eşleme, riven metni, OCR dili, riven etiketleri, Türkçe i18n testleri |
+| Dosya                                                     | Ne yapar                                                                                                                            |
+| --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `services/ocrLanguage.ts`                                 | Oyun dilini Windows OCR etiketine çevirir; reward taraması için `ko` ve `tr` paketlerini seçer                                      |
+| `services/korean/koLocale.ts`, `services/korean/koOcr.ts` | OCR dil seçimi ve dil paketi probe'u aktif dile göre genelleştirildi; dil başına bir kez probe, eksik paket uyarısı                 |
+| `config/shared/textNormalize.ts`                          | `foldDiacritics`: `İ/ı` ve tüm aksanlar katlanır; `normalizeForSearch` ve `normalizeForOcr` kullanır                                |
+| `config/shared/turkishRivenText.ts`                       | Türkçe riven OCR metnini İngilizce stat sözlüğüne çevirir (baştaki `%`, yapışık `sn`, `Grineer'a ... verir`, OCR harf kaymaları)    |
+| `ipc/overlay/rivenScanText.ts`                            | `preprocessOcrText` içinde `tr` için Türkçe çeviriyi çağırır                                                                        |
+| `services/rivenNames.ts`                                  | `cleanTurkishStatLabel`: `%`, `sn`, `verir` temizliği; `SlideAttackCritChanceMod` override'ı                                        |
+| `services/rewardOcrOnnx.ts`                               | ONNX satır temizliği tüm yazı sistemlerini korur (`ş, ğ, ı, İ, ç, ö, ü`)                                                            |
+| `src/i18n/tr.json`                                        | Türkçe arayüz kataloğu: 3.146 çeviri; 97 anahtar İngilizce fallback (özel ad, kısaltma, WTB/WTS, relic tier, placeholder biçimleri) |
+| `src/lib/i18n.ts`, `ipc/overlayI18n.ts`                   | `tr` dili seçeneklerde, yükleyicide ve overlay sözlüklerinde                                                                        |
+| `src/data/petTraits.json`, `src/data/petTraits.ts`        | 166 renk/desen adına DE `dict.tr.json` karşılığı eklendi; `tr` alanı zorunlu                                                        |
+| `src/components/settings/AboutCard.svelte`                | `warframe-api-helper` bağlantısı `hex-call` deposuna çevrildi                                                                       |
+| `tests/main/turkish/*`                                    | Dil normalizasyonu, reward eşleme, riven metni, OCR dili, riven etiketleri, Türkçe i18n testleri                                    |
 
 ## Arayüz çevirisi
 
@@ -83,14 +83,14 @@ Hedefli testler: `tests/main/turkish/*` (33 test), ayrıca
   `[OverlayI18n] locale=tr`, `[GameLocale] locale=tr`, `tr: 4069 names loaded`,
   `[RewardScanner] Item list updated: 608 items, 589 localized`.
 - Relic planner: `era detection: era=lith conf=1.000`, `refinement rows sent
-  count=75 era=lith`, görev tier'i `VoidT1` üzerinden `lith` eşleşti. Ödül overlay
+count=75 era=lith`, görev tier'i `VoidT1` üzerinden `lith` eşleşti. Ödül overlay
   taraması aynı oturumda Türkçe isimlerle çalıştı; kullanıcı onayı alındı.
 - Riven taraması: ilk turda `Mermi Hizl` / `Mermi'Hizl` (Projectile Speed),
   `Corpus'a x0,72 Hasar` / `Infested'e x1,53 Hasar` (değer sırası) ve
   `Coklu Atis1` (sondaki OCR rakamı) hataları logdan yakalandı ve düzeltildi.
   Düzeltme sonrası log: `roll scan: 3 stats found x1.66 Damage to Corpus, +68.6%
-  Magazine Capacity, -49.9% Status Chance`; sonraki kartta `+107.5% Heat,
-  +114.6% Multishot`. Overlay stat satırları, "en iyi" çipleri ve benzer ilan
+Magazine Capacity, -49.9% Status Chance`; sonraki kartta `+107.5% Heat,
++114.6% Multishot`. Overlay stat satırları, "en iyi" çipleri ve benzer ilan
   etiketleri Türkçe `displayName` ile geliyor; eşleme/grading İngilizce adlarla
   devam ediyor.
 - Logda görülen `+85.3% yakinlastirma` (Zoom) ve DE sözlüğündeki diğer riven
@@ -103,7 +103,7 @@ Hedefli testler: `tests/main/turkish/*` (33 test), ayrıca
   tetiklenmedi.
 - `src/data/petTraits.json` içindeki 166 renk/desen adının tamamına DE
   `dict.tr.json` karşılığı eklendi (`Ash Grey` -> `Ash Grisi`, `Striped Fur
-  Pattern` -> `Çizgili Kürk Deseni`); `petTraitsData.test.ts` ve
+Pattern` -> `Çizgili Kürk Deseni`); `petTraitsData.test.ts` ve
   `petGenetics.test.ts` bunu doğruluyor.
 
 ## Açık işler

@@ -84,8 +84,8 @@
     },
     {
       label: $tr("settings.creditSource"),
-      url: "https://github.com/SunlessDantes/WFHelper",
-      text: "GitHub",
+      url: "https://github.com/bahattinercan/wfhelper-tr",
+      text: "wfhelper-tr (GitHub)",
     },
     { label: $tr("settings.creditWebsite"), url: "https://wfhelper.com", text: "wfhelper.com" },
     {

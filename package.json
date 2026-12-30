@@ -1,7 +1,7 @@
 {
   "name": "wfhelper",
   "version": "0.0.0",
-  "description": "Warframe companion: inventory, foundry, relic and riven scanning, market orders.",
+  "description": "Turkish fork of WFHelper: Warframe companion with Turkish UI and Turkish client scanning.",
   "main": ".electron-build/main.js",
   "desktopName": "wfhelper.desktop",
   "engines": {
@@ -246,18 +246,18 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "SunlessDantes",
-        "repo": "WFHelper",
+        "owner": "bahattinercan",
+        "repo": "wfhelper-tr",
         "releaseType": "release"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/SunlessDantes/WFHelper.git"
+    "url": "https://github.com/bahattinercan/wfhelper-tr.git"
   },
   "bugs": {
-    "url": "https://github.com/SunlessDantes/WFHelper/issues"
+    "url": "https://github.com/bahattinercan/wfhelper-tr/issues"
   },
-  "homepage": "https://github.com/SunlessDantes/WFHelper#readme"
+  "homepage": "https://github.com/bahattinercan/wfhelper-tr#readme"
 }

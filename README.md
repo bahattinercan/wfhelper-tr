@@ -1,11 +1,42 @@
-# WFHelper
+# WFHelper-TR
 
-Unofficial Warframe companion app for Windows and Linux. It reads your inventory,
-prices it with live warframe.market data, scans relic rewards on screen and
-tracks your arbitration runs straight from EE.log.
+Turkish fork of WFHelper, the unofficial Warframe companion app for Windows and
+Linux. It reads your inventory, prices it with live warframe.market data, scans
+relic rewards on screen and tracks your arbitration runs straight from EE.log.
+This fork adds a full Turkish interface and Turkish game-language support for
+relic rewards, riven scanning and item names.
 
-**[wfhelper.com](https://wfhelper.com)**: ~~download~~ (this will be the
-old/unforked version), the full feature tour, and FAQ.
+**[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
+
+## Türkçe
+
+WFHelper-TR, WFHelper'ın Türkçe çatalıdır. Windows ve Linux için resmî olmayan
+Warframe yardımcı uygulamasıdır; envanteri okur, canlı warframe.market fiyatlarıyla
+fiyatlandırır, ekrandaki relic ödüllerini ve riven kartlarını tarar, arbitrasyon
+koşularını EE.log üzerinden takip eder.
+
+Türkçe çatalın ekledikleri:
+
+- Tam Türkçe arayüz: **Ayarlar > Görünen dil > Türkçe**
+- Türkçe oyun istemcisi desteği: relic ödül taraması, relic planlayıcı ve riven
+  taraması Türkçe öğe ve stat adlarını okur (**Ayarlar > Öğe adları > Türkçe**)
+- Türkçe riven stat etiketleri, overlay panelleri, en iyi özellik çipleri ve
+  benzer ilan etiketleri
+- Türkçe evcil hayvan renk ve desen adları
+- Windows Türkçe OCR dil paketi desteği; paket yoksa İngilizceye güvenli geri dönüş
+
+Kurulum için [Releases](https://github.com/bahattinercan/wfhelper-tr/releases)
+sayfasındaki `WFHelper-<sürüm>-Setup.exe` dosyasını çalıştırın. Arayüz dili
+varsayılan olarak işletim sisteminden algılanır; isterseniz Ayarlar'dan
+değiştirebilirsiniz.
+
+Upstream proje: [SunlessDantes/WFHelper](https://github.com/SunlessDantes/WFHelper)
+(önceki upstream: [WFHelper/WFHelper](https://github.com/WFHelper/WFHelper)).
+Eski/çatallanmamış sürüm: [wfhelper.com](https://wfhelper.com).
+
+> **Note:** Upstream `wfhelper.com` hosts the old/unforked build. Turkish
+> releases for this fork are published on this repository's
+> [Releases](https://github.com/bahattinercan/wfhelper-tr/releases) page.
 
 ![WFHelper inventory with live warframe.market prices](.github/screenshots/inventory.png)
 
@@ -44,19 +75,20 @@ your own timers can show desktop notifications while you play.
 > **Item names and scans follow the game language.** Set **Settings > Item names**
 > to the language Warframe's interface is in: relic and riven scans read the names
 > the game prints, and Windows needs that language's OCR language pack. English
-> stays the fallback for untranslated names. WFHelper's display language is
-> separate and can be changed in Settings.
+> stays the fallback for untranslated names. This fork ships a full Turkish
+> interface (`Settings > Display language > Türkçe`) and Turkish client scans.
+> WFHelper's display language is separate and can be changed in Settings.
 
 ## Install
 
-Download the latest `WFHelper-<version>-Setup.exe` from [Releases](https://github.com/SunlessDantes/WFHelper/releases) and run it.
+Download the latest `WFHelper-<version>-Setup.exe` from [Releases](https://github.com/bahattinercan/wfhelper-tr/releases) and run it.
 
 Windows SmartScreen may warn you the first time because the installer is
 not code-signed: click "More info", then "Run anyway".
 
 ### Linux
 
-Download `WFHelper-<version>.AppImage` from [Releases](https://github.com/SunlessDantes/WFHelper/releases), make it executable and run it:
+Download `WFHelper-<version>.AppImage` from [Releases](https://github.com/bahattinercan/wfhelper-tr/releases), make it executable and run it:
 
 ```bash
 chmod +x WFHelper-*.AppImage
@@ -76,14 +108,14 @@ memory restriction described under Linux requirements.
 Try it without installing:
 
 ```nix
-nix run github:SunlessDantes/WFHelper
+nix run github:bahattinercan/wfhelper-tr
 ```
 
 Or add it to a flake-based configuration:
 
 ```nix
 {
-  inputs.wfhelper.url = "github:SunlessDantes/WFHelper";
+  inputs.wfhelper.url = "github:bahattinercan/wfhelper-tr";
   inputs.wfhelper.inputs.nixpkgs.follows = "nixpkgs";
 
   # in a NixOS module
@@ -211,6 +243,10 @@ pnpm run dist:win   # build the Windows installer (NSIS)
 
 ## Credits
 
+- [WFHelper-TR](https://github.com/bahattinercan/wfhelper-tr): Turkish fork
+  maintained by bahattinercan, based on
+  [SunlessDantes/WFHelper](https://github.com/SunlessDantes/WFHelper) and the
+  original [WFHelper/WFHelper](https://github.com/WFHelper/WFHelper)
 - [warframe.market](https://warframe.market): prices and order data
 - Digital Extremes' Public Export: item data and images
 - [WFCD](https://github.com/WFCD) community projects:
@@ -220,8 +256,8 @@ pnpm run dist:win   # build the Windows installer (NSIS)
 - [browse.wf](https://browse.wf): extra item icons
 - [sves' arbi analyzer](https://svesk.github.io/arbi/): the arbitration stats
   model this app's analyzer is ported from
-- [Sainan/warframe-api-helper](https://github.com/Sainan/warframe-api-helper):
-  the original inventory snapshot tool the built-in reader is based on
+- [hex-call/warframe-api-helper](https://github.com/hex-call/warframe-api-helper):
+  the inventory snapshot tool the built-in reader is based on
 - AlecaFrame: the `lastData.dat` format the import reads
 
 ## Support
