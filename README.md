@@ -6,7 +6,7 @@ relic rewards on screen and tracks your arbitration runs straight from EE.log.
 This fork adds a full Turkish interface and Turkish game-language support for
 relic rewards, riven scanning and item names.
 
-**[Windows installer indir](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** | **[Tanıtım sitesi](https://bahattinercan.github.io/wfhelper-tr/)** | **[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
+**[Windows installer indir](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.4-Setup.exe)** | **[Tanıtım sitesi](https://bahattinercan.github.io/wfhelper-tr/)** | **[Türkçe](#türkçe)** | **[Releases](https://github.com/bahattinercan/wfhelper-tr/releases)** | **[Source](https://github.com/bahattinercan/wfhelper-tr)**
 
 ## Türkçe
 
@@ -25,7 +25,7 @@ Türkçe çatalın ekledikleri:
 - Türkçe evcil hayvan renk ve desen adları
 - Windows Türkçe OCR dil paketi desteği; paket yoksa İngilizceye güvenli geri dönüş
 
-Kurulum için [WFHelper-2.3.0-tr.3-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)
+Kurulum için [WFHelper-2.3.0-tr.4-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.4-Setup.exe)
 dosyasını indirip çalıştırın; tanıtım ve ekran görüntüleri için
 [tanıtım sitesine](https://bahattinercan.github.io/wfhelper-tr/) göz atın. Tüm sürümler
 [Releases](https://github.com/bahattinercan/wfhelper-tr/releases) sayfasında.
@@ -84,7 +84,7 @@ your own timers can show desktop notifications while you play.
 
 ## Install
 
-Download **[WFHelper-2.3.0-tr.3-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.3-Setup.exe)** (Windows installer) and run it. All releases are on [Releases](https://github.com/bahattinercan/wfhelper-tr/releases).
+Download **[WFHelper-2.3.0-tr.4-Setup.exe](https://github.com/bahattinercan/wfhelper-tr/releases/latest/download/WFHelper-2.3.0-tr.4-Setup.exe)** (Windows installer) and run it. All releases are on [Releases](https://github.com/bahattinercan/wfhelper-tr/releases).
 
 Windows SmartScreen may warn you the first time because the installer is
 not code-signed: click "More info", then "Run anyway".
