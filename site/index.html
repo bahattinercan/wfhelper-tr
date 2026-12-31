@@ -10,6 +10,7 @@
     />
     <meta name="theme-color" content="#070b14" />
     <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://bahattinercan.github.io/wfhelper-tr/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="tr_TR" />
@@ -20,13 +21,111 @@
       content="Envanter, relic ödülleri, riven taraması ve pazar fiyatları. Warframe yan yardımcınız artık Türkçe."
     />
     <meta property="og:url" content="https://bahattinercan.github.io/wfhelper-tr/" />
-    <meta
-      property="og:image"
-      content="https://bahattinercan.github.io/wfhelper-tr/assets/inventory.png"
-    />
+    <meta property="og:image" content="https://bahattinercan.github.io/wfhelper-tr/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WFHelper-TR envanter ekranı ve Türkçe başlık" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="assets/logo.png" />
     <link rel="stylesheet" href="assets/fonts/fonts.css" />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "WFHelper-TR",
+        "url": "https://bahattinercan.github.io/wfhelper-tr/",
+        "inLanguage": "tr"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "WFHelper-TR",
+        "description": "Warframe için Türkçe masaüstü yardımcısı: envanter fiyatları, relic ve riven taraması, arbitrasyon takibi.",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" },
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://bahattinercan.github.io/wfhelper-tr/",
+        "downloadUrl": "https://github.com/bahattinercan/wfhelper-tr/releases/latest",
+        "isBasedOn": "https://github.com/SunlessDantes/WFHelper",
+        "inLanguage": "tr"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "WFHelper-TR nedir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Warframe için resmî olmayan, açık kaynaklı bir masaüstü yardımcısıdır. Envanter takibi, pazar fiyatları, relic ve riven taraması, arbitrasyon analizi ve dünya durumu gibi özellikleri tek uygulamada toplar. Bu sürüm, projeye Türkçe arayüz ve Türkçe oyun istemcisi desteği ekler."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ücretsiz mi, hesap gerekiyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet, tamamen ücretsizdir ve MIT lisanslıdır. Uygulamayı kullanmak için hesap oluşturmanız gerekmez. Yalnızca warframe.market ilanlarınızı yönetmek isterseniz isteğe bağlı olarak warframe.market oturumu açabilirsiniz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Envanterimi nasıl okuyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oyun çalışırken envanteri uygulamanın kendisi indirebilir; bu yöntem oyunun belleğini okur. Belleği okutmak istemiyorsanız envanterinizi JSON dosyası veya AlecaFrame önbelleği olarak içe aktarabilirsiniz. Envanter olmadan da dünya durumu ve warframe.market özellikleri çalışır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fiyatlar nereden geliyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pazar fiyatları warframe.market'ten gelir. Uygulama bu verileri kendi önbellek sunucusu üzerinden alır; sunucu her istek için rota, durum kodu, süre ve eşya bilgisi gibi kayıtları tutar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Windows SmartScreen neden uyarı gösteriyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kurulum dosyası ticari bir kod imzalama sertifikasıyla imzalanmamıştır. Windows bu yüzden ilk çalıştırmada \"Bilinmeyen yayıncı\" uyarısı verebilir. Dosyayı bu deponun Releases sayfasından indirdiyseniz Ek bilgi ve Yine de çalıştır seçenekleriyle devam edebilirsiniz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Türkçe oyun istemcisinde tarama çalışıyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Ayarlar > Öğe adları bölümünü Türkçe yaptığınızda relic ödülleri, relic planlayıcı ve riven taraması Türkçe isimleri okur. Windows'ta Türkçe OCR dil paketi kurulu değilse uygulama bunu günlük dosyasında bildirir ve güvenli biçimde İngilizceye döner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Verilerim nereye gidiyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Envanter anlık görüntüleri, arbitrasyon kayıtları ve istatistikler bilgisayarınızda kalır. Uygulama fiyat, oyun verisi ve güncelleme için kendi önbellek sunucusuna ve ilgili açık servislere bağlanır. Bu sunucu her istek için rota, durum kodu, süre ve eşya bilgisi gibi kayıtları tutar ve günlük aktif kullanıcı sayısını anonim olarak sayar. Uygulamada hata raporu veya telemetri yoktur; reklam veya hesap takibi yapılmaz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Linux'ta çalışır mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Üst proje Linux için AppImage ve NixOS paketi sunar. Bu sayfadaki Windows kurulum dosyası yalnızca Windows içindir; Linux için depodaki kaynak koddan derleme adımlarını izleyebilirsiniz."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body id="top">
     <a class="skip-link" href="#content">İçeriğe geç</a>
@@ -388,7 +487,7 @@
             <ul class="check-list">
               <li>Canlı platinyum değeri ve ilan defteri</li>
               <li>Mastery, foundry ve relic planlayıcı</li>
-              <li>Windows ve Linux üzerinde çalışır</li>
+              <li>Windows 10 ve 11 için kurulum dosyası</li>
             </ul>
           </div>
           <figure class="shot-frame">
@@ -433,7 +532,7 @@
                   <h3>Kur ve uygulamayı aç</h3>
                   <p>
                     Kurulumu tamamlayın. Uygulama Türkçe arayüzü otomatik olarak seçer;
-                    isterseniz <strong>Ayarlar &gt; Görünen dil</strong> bölümünden değiştirebilirsiniz.
+                    isterseniz <strong>Ayarlar &gt; Arayüz dili</strong> bölümünden değiştirebilirsiniz.
                   </p>
                 </div>
               </li>
@@ -543,6 +642,23 @@
               </p>
             </details>
             <details name="sss">
+              <summary>Envanterimi nasıl okuyor?</summary>
+              <p>
+                Oyun çalışırken envanteri uygulamanın kendisi indirebilir; bu yöntem oyunun belleğini
+                okur. Belleği okutmak istemiyorsanız envanterinizi JSON dosyası veya AlecaFrame önbelleği
+                olarak içe aktarabilirsiniz. Envanter olmadan da dünya durumu ve warframe.market
+                özellikleri çalışır.
+              </p>
+            </details>
+            <details name="sss">
+              <summary>Fiyatlar nereden geliyor?</summary>
+              <p>
+                Pazar fiyatları warframe.market'ten gelir. Uygulama bu verileri kendi önbellek sunucusu
+                üzerinden alır; sunucu her istek için rota, durum kodu, süre ve eşya bilgisi gibi
+                kayıtları tutar.
+              </p>
+            </details>
+            <details name="sss">
               <summary>Windows SmartScreen neden uyarı gösteriyor?</summary>
               <p>
                 Kurulum dosyası ticari bir kod imzalama sertifikasıyla imzalanmamıştır. Windows
@@ -556,15 +672,18 @@
               <p>
                 Evet. Ayarlar &gt; Öğe adları bölümünü Türkçe yaptığınızda relic ödülleri, relic
                 planlayıcı ve riven taraması Türkçe isimleri okur. Windows'ta Türkçe OCR dil
-                paketi kurulu değilse uygulama bunu bildirir ve güvenli biçimde İngilizceye döner.
+                paketi kurulu değilse uygulama bunu günlük dosyasında bildirir ve güvenli biçimde
+                İngilizceye döner.
               </p>
             </details>
             <details name="sss">
               <summary>Verilerim nereye gidiyor?</summary>
               <p>
                 Envanter anlık görüntüleri, arbitrasyon kayıtları ve istatistikler bilgisayarınızda
-                kalır. Uygulama yalnızca fiyatlar, oyun verileri ve güncellemeler için ilgili
-                servislere bağlanır; reklam veya hesap takibi yapmaz.
+                kalır. Uygulama fiyat, oyun verisi ve güncelleme için kendi önbellek sunucusuna ve
+                ilgili açık servislere bağlanır. Bu sunucu her istek için rota, durum kodu, süre ve
+                eşya bilgisi gibi kayıtları tutar ve günlük aktif kullanıcı sayısını anonim olarak
+                sayar. Uygulamada hata raporu veya telemetri yoktur; reklam veya hesap takibi yapılmaz.
               </p>
             </details>
             <details name="sss">
@@ -637,6 +756,11 @@
           <a href="https://github.com/bahattinercan/wfhelper-tr" target="_blank" rel="noopener noreferrer">Kaynak kodu</a>
           <a href="https://github.com/bahattinercan/wfhelper-tr/releases" target="_blank" rel="noopener noreferrer">Sürümler</a>
           <a href="https://github.com/bahattinercan/wfhelper-tr/issues" target="_blank" rel="noopener noreferrer">Sorun bildir</a>
+          <a href="rehber/turkce-tarama.html">Türkçe tarama rehberi</a>
+          <a href="rehber/envanter-ve-fiyatlar.html">Envanter ve fiyatlar</a>
+          <a href="rehber/guvenlik-ve-gizlilik.html">Güvenlik ve gizlilik</a>
+          <a href="sitemap.xml">Site haritası</a>
+          <a href="llms.txt">AI için site özeti</a>
           <a href="#top">Başa dön</a>
         </nav>
       </div>

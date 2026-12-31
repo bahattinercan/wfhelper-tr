@@ -1171,6 +1171,124 @@ main[id] {
   white-space: nowrap;
 }
 
+/* Guide pages */
+.guide-header .header-inner {
+  flex-wrap: wrap;
+  padding-block: 0.4rem;
+}
+
+.guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.guide-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.5rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.guide-nav a:hover,
+.guide-nav a[aria-current="page"] {
+  color: var(--cyan);
+}
+
+.guide {
+  padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3.5rem, 6vw, 5rem);
+}
+
+.guide-crumbs {
+  margin-block-end: 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.guide-crumbs a {
+  color: var(--muted);
+}
+
+.guide h1 {
+  max-inline-size: 22ch;
+  margin-block-end: 0.9rem;
+  font-size: clamp(2.2rem, 1.4rem + 3.4vw, 3.5rem);
+}
+
+.guide-lead {
+  max-inline-size: 62ch;
+  margin-block-end: 0.75rem;
+  color: var(--ink-soft);
+  font-size: clamp(1.03rem, 0.97rem + 0.25vw, 1.14rem);
+}
+
+.guide-date {
+  margin-block-end: 2rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.prose {
+  max-inline-size: 46rem;
+}
+
+.prose h2 {
+  margin-block: 2.4rem 0.8rem;
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.1rem);
+}
+
+.prose h3 {
+  margin-block: 1.6rem 0.5rem;
+  font-size: 1.3rem;
+}
+
+.prose p,
+.prose li {
+  color: var(--ink-soft);
+}
+
+.prose p {
+  margin-block-end: 1rem;
+}
+
+.prose ul,
+.prose ol {
+  margin-block-end: 1.1rem;
+  padding-inline-start: 1.3rem;
+}
+
+.prose li {
+  margin-block-end: 0.4rem;
+}
+
+.prose strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.guide-note {
+  margin-block: 1.4rem;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid rgba(243, 201, 105, 0.26);
+  border-radius: var(--radius-md);
+  background: rgba(243, 201, 105, 0.06);
+}
+
+.guide-note p {
+  margin-block-end: 0;
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+}
+
+.guide-next {
+  margin-block-start: 2.6rem;
+  padding-block-start: 1.4rem;
+  border-block-start: 1px solid var(--line);
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid,

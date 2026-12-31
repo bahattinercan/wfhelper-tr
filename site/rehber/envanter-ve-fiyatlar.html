@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Envanter ve warframe.market fiyatları | WFHelper-TR</title>
+    <meta
+      name="description"
+      content="WFHelper-TR'de envanterinizi oyundan, JSON dosyasından ya da AlecaFrame önbelleğinden nasıl alacağınızı ve warframe.market fiyatlarının nereden geldiğini anlatan rehber."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://bahattinercan.github.io/wfhelper-tr/rehber/envanter-ve-fiyatlar.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="WFHelper-TR" />
+    <meta property="og:title" content="Envanter ve warframe.market fiyatları | WFHelper-TR" />
+    <meta
+      property="og:description"
+      content="Envanter kaynakları, envanter olmadan kullanım ve warframe.market fiyatlarının kaynağı."
+    />
+    <meta property="og:url" content="https://bahattinercan.github.io/wfhelper-tr/rehber/envanter-ve-fiyatlar.html" />
+    <meta property="og:image" content="https://bahattinercan.github.io/wfhelper-tr/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../assets/logo.png" />
+    <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Envanter ve warframe.market fiyatları",
+        "description": "WFHelper-TR'de envanterinizi oyundan, JSON dosyasından ya da AlecaFrame önbelleğinden nasıl alacağınızı ve warframe.market fiyatlarının nereden geldiğini anlatan rehber.",
+        "inLanguage": "tr",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "mainEntityOfPage": "https://bahattinercan.github.io/wfhelper-tr/rehber/envanter-ve-fiyatlar.html",
+        "author": { "@type": "Organization", "name": "WFHelper-TR" },
+        "publisher": { "@type": "Organization", "name": "WFHelper-TR" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://bahattinercan.github.io/wfhelper-tr/" },
+          { "@type": "ListItem", "position": 2, "name": "Envanter ve fiyatlar", "item": "https://bahattinercan.github.io/wfhelper-tr/rehber/envanter-ve-fiyatlar.html" }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">İçeriğe geç</a>
+
+    <header class="site-header guide-header">
+      <div class="header-inner">
+        <a class="brand" href="../index.html" aria-label="WFHelper-TR ana sayfa">
+          <img src="../assets/logo.png" alt="" width="36" height="36" />
+          <span class="brand-text">WFHelper<span class="brand-accent">-TR</span></span>
+        </a>
+        <nav class="guide-nav" aria-label="Rehber menüsü">
+          <a href="turkce-tarama.html">Türkçe tarama</a>
+          <a href="envanter-ve-fiyatlar.html" aria-current="page">Envanter ve fiyatlar</a>
+          <a href="guvenlik-ve-gizlilik.html">Güvenlik</a>
+          <a href="../index.html#kurulum">İndir</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <article class="guide">
+        <div class="container">
+          <p class="guide-crumbs"><a href="../index.html">Ana sayfa</a> / Envanter ve fiyatlar</p>
+          <h1>Envanter ve pazar fiyatları</h1>
+          <p class="guide-lead">
+            WFHelper-TR envanterinizi üç yoldan alabilir. Sahip olduğunuz öğelere bağlı özellikler için
+            bu adımı tamamlamanız gerekir; dünya durumu ve pazar bölümleri envanter olmadan da çalışır.
+          </p>
+          <p class="guide-date">Son güncelleme: 1 Ocak 2027</p>
+
+          <div class="prose">
+            <h2>Envanter kaynakları</h2>
+
+            <h3>Çalışan oyundan okuma (önerilen)</h3>
+            <p>
+              Windows'ta uygulama, Warframe açıkken oyunun oturum bilgisini kullanarak envanterinizi
+              kendisi indirir. Ek dosya gerekmez. Bu seçenek oyunun belleğini okur; ayrıntılar için
+              <a href="guvenlik-ve-gizlilik.html">güvenlik ve gizlilik</a> rehberine bakın.
+            </p>
+
+            <h3>JSON içe aktarma</h3>
+            <p>
+              Elinizde bir <code>inventory.json</code> dışa aktarımı varsa onu seçerek içe aktarabilirsiniz.
+              Bu yöntem oyunun belleğine dokunmaz.
+            </p>
+
+            <h3>AlecaFrame içe aktarma</h3>
+            <p>
+              AlecaFrame'in yerel <code>lastData.dat</code> önbelleği çözülerek okunur. Bu yöntem de
+              oyunun belleğini okumaz.
+            </p>
+
+            <h2>Envanter olmadan kullanım</h2>
+            <p>
+              İlk kurulum sihirbazında envanter bağlamadan devam edebilirsiniz. Dünya durumu, arbitrasyon
+              takvimi ve warframe.market özellikleri bu durumda da çalışır. Sahip olduğunuz adetlere bağlı
+              özellikler (relic planlayıcı, Foundry ve Mastery) envanter gerektirir; envanteri daha sonra
+              Ayarlar'dan bağlayabilirsiniz.
+            </p>
+
+            <h2>Pazar fiyatları nereden geliyor?</h2>
+            <p>
+              Fiyatlar, ilanlar ve ilan defteri <strong>warframe.market</strong>'ten gelir. Uygulama bu
+              verileri kendi önbellek sunucusu üzerinden alır. Sunucu her istek için rota, durum kodu, süre
+              ve eşya bilgisini kaydeder; ayrıntılar güvenlik ve gizlilik rehberinde.
+            </p>
+            <p>
+              Fiyatları görmek için warframe.market hesabı gerekmez. Yalnızca kendi ilanlarınızı uygulama
+              içinden yönetmek isterseniz isteğe bağlı olarak oturum açabilirsiniz.
+            </p>
+
+            <div class="guide-note">
+              <p>
+                Envanter değeriniz zaman içinde değişebilir: canlı fiyatlar ve ilan defteri değiştikçe
+                toplam platin değeri de değişir. Eski bir envanter anlık görüntüsü yerine güncel bir
+                okuma için oyunu açıkken envanteri yeniden okutun.
+              </p>
+            </div>
+
+            <div class="guide-next">
+              <h2>Sırada ne var?</h2>
+              <ul>
+                <li><a href="turkce-tarama.html">Türkçe relic ve riven taraması</a></li>
+                <li><a href="guvenlik-ve-gizlilik.html">Güvenlik ve gizlilik</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="../assets/logo.png" alt="" width="32" height="32" />
+          <div>
+            <p class="footer-title">WFHelper-TR</p>
+            <p class="footer-note">
+              Türkçe Warframe yardımcısı. Üst proje
+              <a href="https://github.com/SunlessDantes/WFHelper" target="_blank" rel="noopener noreferrer">SunlessDantes/WFHelper</a>
+              tabanlıdır.
+            </p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Site bağlantıları">
+          <a href="../index.html">Ana sayfa</a>
+          <a href="https://github.com/bahattinercan/wfhelper-tr" target="_blank" rel="noopener noreferrer">Kaynak kodu</a>
+          <a href="https://github.com/bahattinercan/wfhelper-tr/issues" target="_blank" rel="noopener noreferrer">Sorun bildir</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          Resmî olmayan hayran projesidir; Digital Extremes ile bağlantılı değildir ve şirket
+          tarafından onaylanmamıştır. Warframe ve ilgili varlıklar Digital Extremes Ltd.
+          şirketine aittir.
+        </p>
+        <p class="footer-license">MIT lisansı · Türkiye'de yapıldı</p>
+      </div>
+    </footer>
+  </body>
+</html>

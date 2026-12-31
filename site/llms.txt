@@ -1,0 +1,21 @@
+# WFHelper-TR
+
+> Türkçe Warframe yardımcı uygulaması (Windows). Envanter fiyatları, relic ve riven
+> taraması, arbitrasyon takibi ve dünya durumu. Açık kaynak (MIT), resmî olmayan hayran projesi.
+> Türkçe arayüz ve Türkçe oyun istemcisi taraması için bu çatal eklenmiştir.
+
+Kaynak kod: https://github.com/bahattinercan/wfhelper-tr
+Üst proje: https://github.com/SunlessDantes/WFHelper
+Sürümler ve kurulum dosyası: https://github.com/bahattinercan/wfhelper-tr/releases
+
+## Sayfalar
+
+- [Ana sayfa](https://bahattinercan.github.io/wfhelper-tr/): özellikler, kurulum, sık sorulan sorular
+- [Türkçe relic ve riven taraması](https://bahattinercan.github.io/wfhelper-tr/rehber/turkce-tarama.html): oyun dili, Windows OCR dil paketi, overlay ayarları
+- [Envanter ve warframe.market fiyatları](https://bahattinercan.github.io/wfhelper-tr/rehber/envanter-ve-fiyatlar.html): envanter kaynakları, envanter olmadan kullanım, fiyat kaynağı
+- [Güvenlik ve gizlilik](https://bahattinercan.github.io/wfhelper-tr/rehber/guvenlik-ve-gizlilik.html): yerel veriler, bağlanılan servisler, SmartScreen uyarısı
+
+## Notlar
+
+- Sayfalardaki bilgiler proje belgelerine dayanır; kesin davranış için kaynak koda ve sürüm notlarına bakın.
+- Windows dışında kurulum dosyası sunulmaz; Linux için üst projenin AppImage paketi vardır.
