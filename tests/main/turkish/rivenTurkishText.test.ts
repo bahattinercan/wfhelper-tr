@@ -98,8 +98,9 @@ describe("Turkish riven card text", () => {
     expect(translateTurkishRivenText("%+55,1 Sarjor Kapasitesi")).toBe("+55,1% Magazine Capacity");
     expect(translateTurkishRivenText("Glneer'a x1,53 Hasar")).toBe("x1,53 Damage to Grineer");
     expect(translateTurkishRivenText("0+111,4% statu sansl")).toBe("0+111,4% Status Chance");
+    // The wrapped "verir" joins its stat line; the parsed stats below are unchanged.
     expect(translateTurkishRivenText("a Corpus'a x1,42 Hasar\nverir")).toBe(
-      "a x1,42 Damage to Corpus\nverir",
+      "a x1,42 Damage to Corpus",
     );
 
     setGameLocale("tr");

@@ -368,6 +368,12 @@ const STAT_NAME_WORDS: ReadonlySet<string> = new Set([
   "pesados",
 ]);
 
+function isBareWeaponTitle(line: string): boolean {
+  if (/[+\-\u2013%\d]/.test(line)) return false;
+  const words = line.toLowerCase().match(/[a-z]{4,}/g) ?? [];
+  return words.some((word) => !STAT_NAME_WORDS.has(word));
+}
+
 function hasTitleAboveStats(cleaned: string): boolean {
   for (const line of cleaned.split(/\r?\n/)) {
     if (looksStatLike(line)) return false;
@@ -710,6 +716,10 @@ function parseStatsFromLines(text: string, dropped?: string[]): RivenStat[] {
           extracted = suffixExtracted;
         }
       }
+
+      // A title such as "Dual Heat Swords" spells a stat but carries no sign, digit or
+      // stat-only wording; it is not a valueless roll line.
+      if ((extracted?.value ?? null) === null && isBareWeaponTitle(line)) continue;
 
       const positive = extracted?.positive ?? true;
       let value = extracted?.value ?? null;

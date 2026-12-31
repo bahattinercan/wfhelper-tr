@@ -354,7 +354,8 @@ const CHOICE_RESCAN_DELAY_MS = 1200;
 
 // The reveal animation can outlast ROLL_SCAN_DELAY_MS on a slow machine.
 const ROLL_STALE_RESCAN_DELAY_MS = 1100;
-const MAX_ROLL_STALE_RESCANS = 2;
+// The reveal smoke can hide a card's title for several seconds; four tries still cover it.
+const MAX_ROLL_STALE_RESCANS = 4;
 
 let _rivenInitialStats: rivenScan.RivenStat[] = [];
 let _rivenNewRollStats: rivenScan.RivenStat[] = [];
