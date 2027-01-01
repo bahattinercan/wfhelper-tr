@@ -19,7 +19,8 @@
     "e2e/scenarios/**/*.cjs",
     "scripts/**/*.cjs",
     "scripts/**/*.js",
-    "scripts/**/*.mjs"
+    "scripts/**/*.mjs",
+    "site/app.js"
   ],
   "project": ["**/*.{ts,js,mjs,cjs,svelte}"],
   "ignoreBinaries": ["powershell", "wrangler"],
