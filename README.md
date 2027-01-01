@@ -91,7 +91,7 @@ not code-signed: click "More info", then "Run anyway".
 
 ### Linux
 
-Download `WFHelper-<version>.AppImage` from [Releases](https://github.com/bahattinercan/wfhelper-tr/releases), make it executable and run it:
+This fork publishes only the Windows installer. Download `WFHelper-<version>.AppImage` from the [upstream Releases](https://github.com/SunlessDantes/WFHelper/releases), make it executable and run it:
 
 ```bash
 chmod +x WFHelper-*.AppImage
