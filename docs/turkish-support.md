@@ -1,7 +1,7 @@
 # Türkçe destek çalışma notları
 
 Çatal: `bahattinercan/wfhelper-tr` (SunlessDantes/WFHelper, MIT lisanslı WFHelper/WFHelper devam çatalı; GitHub deposu 30 Aralık 2026'da wfhelper-tr olarak yeniden adlandırıldı).
-Aktif dal: `feat/turkish-support-v2`, taban `upstream/main` (`0684613`, 29 Ara 2026).
+Aktif dal: `main`, taban `upstream/main` (`22c47eb1`, `v2.3.0-beta.2`, 1 Oca 2027).
 Eski dal `feat/turkish-support` (upstream `06fa6897` tabanlı 8 commit) arşivde duruyor;
 yeni mimaride çoğu karşılığı Sunless tarafından farklı şekilde çözüldüğü için taşınmadı.
 
