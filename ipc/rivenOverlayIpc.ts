@@ -30,6 +30,7 @@ import { sleep } from "../services/sleep";
 import * as rivenGrading from "../services/rivenGrading";
 import * as rivenDataSvc from "../services/rivenData";
 import * as rivenBestAttributes from "../services/rivenBestAttributes";
+import { resolveRivenMarketSlug } from "../services/wfmRivenItems";
 import * as wfmRivenSearch from "../services/wfmRivenSearch";
 import * as warframeStatus from "../services/warframeStatus";
 import { withScope } from "../services/logger";
@@ -471,7 +472,7 @@ function sendWeaponEnrichment(): void {
     }
   });
 
-  const slug = rivenDataSvc.getRivenFamilySlug(_rivenWeaponName);
+  const slug = resolveRivenMarketSlug(_rivenWeaponName);
   // A slow search (clearance re-solve) can settle after the session ended or another weapon was
   // applied; its answer then belongs to a panel that is no longer showing that weapon.
   const startedWeapon = _rivenWeaponName;
